@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "value"
+  ],
+  "properties": {
+    "value": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ready",
+        "message"
+      ],
+      "properties": {
+        "ready": {
+          "type": "boolean",
+          "const": true
+        },
+        "message": {
+          "type": "string",
+          "pattern": "^Selenoid v3\\.0\\.13 built at .+$"
+        }
+      }
+    }
+  }
+}
